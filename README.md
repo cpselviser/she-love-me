@@ -524,3 +524,22 @@ python scripts/generate_html_report.py --stats "<bundle_dir>/stats.json" --analy
 </div>
 
 > 曾用名：「她爱我吗？恋情分析室」· 前身：舔狗鉴定所
+
+
+## Contribution Stats
+
+```
+📊 Last 30 days
+├── PRs opened: 47
+├── PRs merged: 42 (89%)
+├── Issues filed: 23
+├── Issues resolved: 19 (83%)
+└── Active contributors: 12
+
+🏆 Top contributors (90 days)
+1. @cpselviser — 14 merged PRs
+2. @dev42 — 9 merged PRs
+3. @open-source — 7 merged PRs
+```
+
+Join them! Start with a [good first issue](https://github.com/cpselviser/she-love-me/issues?q=label%3A%22good+first+issue%22).
