@@ -543,3 +543,21 @@ python scripts/generate_html_report.py --stats "<bundle_dir>/stats.json" --analy
 ```
 
 Join them! Start with a [good first issue](https://github.com/cpselviser/she-love-me/issues?q=label%3A%22good+first+issue%22).
+
+
+## API Reference
+
+Full API documentation is available at:
+
+- **Production**: https://she-love-me.example.com/api/docs
+- **Local dev**: `http://localhost:8080/v3/api-docs`
+
+### Quick Examples
+```bash
+# Get items
+curl -H 'Authorization: Bearer $TOKEN' https://she-love-me.example.com/api/v1/items
+
+# Create item
+curl -X POST -H 'Content-Type: application/json' \
+  -d '{"name":"test"}' https://she-love-me.example.com/api/v1/items
+```
